@@ -15,9 +15,6 @@
 
 ตัวอย่างการใช้งาน (PowerShell)
 ```powershell
-# เปลี่ยนเป็นไดเรกทอรีโปรเจกต์
-Set-Location -Path 'D:\source\repos\whoami-service'
-
 # ติดตั้ง dependency (จะยกระดับสิทธิ์เป็น Administrator หากจำเป็น)
 .\install-service.ps1
 
